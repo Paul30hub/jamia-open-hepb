@@ -1,4 +1,4 @@
-Identifying disease stages in claims data: do tabular foundation models outperform ICD-based rules and other machine learning methods?
+#Identifying disease stages in claims data: do tabular foundation models outperform ICD-based rules and other machine learning methods?
 
 This repository contains the analysis code for the manuscript submitted to JAMIA Open.
 Study overview
