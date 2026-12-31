@@ -1,6 +1,6 @@
 """
-Binary classification pipeline: porteur_inactif
-Models: TabPFN and TabICL
+Binary classification pipeline: inactive_carrier
+Models: TabPFNv2 and TabICLv2
 Python equivalent of the R (tidymodels) pipeline.
 """
 
