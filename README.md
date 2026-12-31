@@ -20,9 +20,9 @@ The evaluated approaches include:
 
 The repository is organized into the following directories:
 
-- `R/`: R scripts for data pre-processing, model development and evaluation of the main script.
-- `Python/`: Python scripts for tabular foundation model development of the main script.
-- `supplementary/`: Additional sensitivity analysis scripts.
+- `R/`: R scripts for data preprocessing, conventional machine learning model development (XGBoost, Elastic Net, SVM and KNN), implementation of ICD-based rules, and comparative performance evaluation using predictions from all models, including tabular foundation models.
+- `Python/`: Python scripts for tabular foundation model development and prediction generation.
+- `Sensitivity analysis/`: Additional scripts for sensitivity analyses.
 
 ## Data availability
 
