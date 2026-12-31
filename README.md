@@ -20,7 +20,7 @@ The evaluated approaches include:
 
 The repository is organized into the following directories:
 
-- `R/`: R scripts for data preparation, feature selection, model development and evaluation of the main script.
+- `R/`: R scripts for data pre-processing, model development and evaluation of the main script.
 - `Python/`: Python scripts for tabular foundation model development of the main script.
 - `supplementary/`: Additional sensitivity analysis scripts.
 
