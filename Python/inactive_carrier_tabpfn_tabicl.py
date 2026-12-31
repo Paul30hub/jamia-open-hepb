@@ -28,20 +28,16 @@ import tabpfn
 from tabpfn import TabPFNClassifier
 from tabpfn.model_loading import resolve_model_path
 
-print(tabpfn.__version__)  # Should display 2.2.1
-
-path, model_dir, name, which = resolve_model_path(
-    None, "classifier", "v2"
-)
-
-print(path)          # Full checkpoint path
-print(path.exists()) # True if the checkpoint file exists
+print(tabpfn.__version__)                        # 2.2.1
+path, model_dir, name, which = resolve_model_path(None, "classifier", "v2")
+print(path)                                      # Full checkpoint path
+print(path.exists())                             # True
 
 from importlib.metadata import version
 from tabicl import TabICLClassifier
 
-print(version("tabicl"))
-print(TabICLClassifier().get_params()["checkpoint_version"])
+print(version("tabicl"))  #2.2.1
+print(TabICLClassifier().get_params()["checkpoint_version"]) #tabicl-classifier-v2-20260212.ckpt
 
 import shap
 import pyreadr
