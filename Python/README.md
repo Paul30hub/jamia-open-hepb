@@ -1,11 +1,6 @@
 # Python scripts
 
-This directory contains the Python scripts used for the development and evaluation of tabular foundation models.
-
-## Models
-
-- **TabPFN (TabPFNv2)**
-- **TabICL (TabICLv2)**
+This directory contains the Python scripts used for the development of tabular foundation models.
 
 ## Software requirements
 
