@@ -105,7 +105,6 @@ w1 <- n0/n1
 
 rec <- recipe(cirrh_fiable ~ ., data = train_data) %>%
   step_dummy(all_nominal_predictors()) %>% 
-  #step_log(all_numeric_predictors(), offset = 1) %>% 
   step_center(all_numeric_predictors()) %>% 
   step_scale(all_numeric_predictors())
 
