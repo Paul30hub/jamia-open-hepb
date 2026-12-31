@@ -1,6 +1,6 @@
 """
 Binary classification pipeline: cirrhosis
-Models: TabPFN and TabICL
+Models: TabPFNv2 and TabICLv2
 Python equivalent of the R (tidymodels) pipeline provided.
 """
 
