@@ -1,6 +1,6 @@
 # Python scripts
 
-This directory contains the Python scripts used for the development of tabular foundation models.
+This directory contains the Python scripts used for the development of tabular foundation models for both outcomes cirhhosis and inactive carrier.
 
 ## Software requirements
 
