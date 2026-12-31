@@ -123,10 +123,7 @@ w1 <- n0 / n1
 #   mutate(weights = importance_weights(ifelse(porteur_inactif == "yes", w1, w0)))
 
 rec <- recipe(porteur_inactif ~ ., data = train_data) %>%
-  step_zv(all_predictors()) %>% 
-  step_corr(all_numeric_predictors(), threshold = 0.9, method = "spearman") %>% 
   step_dummy(all_nominal_predictors()) %>% 
-  # step_log(all_numeric_predictors(), offset = 1) %>% 
   step_center(all_numeric_predictors()) %>% 
   step_scale(all_numeric_predictors())
 
