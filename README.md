@@ -10,7 +10,6 @@ The evaluated approaches include:
 
 - ICD-10-based rule algorithms
 - Elastic Net
-- Random Forest
 - XGBoost
 - K-Nearest Neighbors (KNN)
 - Support Vector Machine (SVM)
@@ -21,12 +20,9 @@ The evaluated approaches include:
 
 The repository is organized into the following directories:
 
-- `R/`: R scripts for data preparation, feature selection, model development and evaluation.
-- `Python/`: Python scripts for tabular foundation model development.
-- `figures/`: Scripts or resources related to figure generation.
-- `supplementary/`: Additional analysis scripts.
-
-*The repository structure will be updated as the analysis scripts are added.*
+- `R/`: R scripts for data preparation, feature selection, model development and evaluation of the main script.
+- `Python/`: Python scripts for tabular foundation model development of the main script.
+- `supplementary/`: Additional sensitivity analysis scripts.
 
 ## Data availability
 
