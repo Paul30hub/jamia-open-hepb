@@ -36,8 +36,8 @@ print(path.exists())                             # True
 from importlib.metadata import version
 from tabicl import TabICLClassifier
 
-print(version("tabicl"))
-print(TabICLClassifier().get_params()["checkpoint_version"])
+print(version("tabicl"))  #2.2.1
+print(TabICLClassifier().get_params()["checkpoint_version"]) #tabicl-classifier-v2-20260212.ckpt
 
 import shap
 import pyreadr
